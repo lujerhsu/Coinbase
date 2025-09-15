@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>Coinbase Wallet</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      background-color: #0b0c10;
+      color: #fff;
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    .wallet-container {
+      max-width: 420px;
+      margin: 30px auto;
+      background-color: #1f2833;
+      border-radius: 15px;
+      padding: 25px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+    }
+
+    .wallet-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .wallet-header img {
+      height: 35px;
+    }
+
+    .wallet-user {
+      font-size: 14px;
+      color: #aaa;
+      margin-top: 8px;
+    }
+
+    .balance {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 20px 0 10px;
+    }
+
+    .balance h2 {
+      margin: 0;
+      font-size: 20px;
+      color: #ccc;
+    }
+
+    .balance .amount {
+      font-size: 22px;
+      font-weight: bold;
+      color: #00ffae;
+    }
+
+    .section-title {
+      font-size: 18px;
+      color: #66fcf1;
+      margin: 15px 0;
+    }
+
+    .asset {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: #0b0c10;
+      padding: 12px 15px;
+      border-radius: 10px;
+      margin-bottom: 12px;
+    }
+
+    .asset-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .asset-left img {
+      width: 28px;
+      height: 28px;
+    }
+
+    .asset-symbol {
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    .asset-name {
+      font-size: 12px;
+      color: #bbb;
+    }
+
+    .asset-right {
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 12px;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <div class="wallet-container">
+    <!-- 顶部 Logo + 用户名 -->
+    <div class="wallet-header">
+      <img src="https://logos-world.net/wp-content/uploads/2020/09/Coinbase-Logo.png" alt="Coinbase Logo">
+    </div>
+    <div class="wallet-user">lujerhsu.cb.id</div>
+
+    <!-- Balance 区域 -->
+    <div class="balance">
+      <h2>Balance</h2>
+      <div class="amount">$115,545</div>
+    </div>
+
+    <!-- Crypto 标题 -->
+    <div class="section-title">Crypto</div>
+
+    <!-- BTC -->
+    <div class="asset">
+      <div class="asset-left">
+        <img src="https://cryptologos.cc/logos/bitcoin-btc-logo.png" alt="BTC Logo">
+        <div>
+          <div class="asset-symbol">BTC</div>
+          <div class="asset-name">Bitcoin</div>
+        </div>
+      </div>
+      <div class="asset-right">1.0</div>
+    </div>
+
+    <!-- ETH -->
+    <div class="asset">
+      <div class="asset-left">
+        <img src="https://cryptologos.cc/logos/ethereum-eth-logo.png" alt="ETH Logo">
+        <div>
+          <div class="asset-symbol">ETH</div>
+          <div class="asset-name">Ethereum</div>
+        </div>
+      </div>
+      <div class="asset-right">0.03</div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">数据来源 Coinbase Wallet</div>
+  </div>
+</body>
+</html>    
